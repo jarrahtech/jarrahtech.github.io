@@ -6,9 +6,32 @@
     <atom:link href="http://www.jarrahtechnology.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Jarrah Technology</description>
     <language>en-us</language>
-    <pubDate>Wed, 20 Nov 2024 14:28:28 +0800</pubDate>
-    <lastBuildDate>Wed, 20 Nov 2024 14:28:28 +0800</lastBuildDate>
+    <pubDate>Thu, 15 Jan 2026 15:07:52 +0800</pubDate>
+    <lastBuildDate>Thu, 15 Jan 2026 15:07:52 +0800</lastBuildDate>
 
+    
+    <item>
+      <title>Bye</title>
+      <link>http://www.jarrahtechnology.com/2025/12/12/Bye.html</link>
+      <pubDate>Fri, 12 Dec 2025 00:00:00 +0800</pubDate>
+      <guid>http://www.jarrahtechnology.com/2025/12/12/Bye</guid>
+      <description>&lt;p&gt;&lt;em&gt;This post was first published at &lt;a href=&quot;www.cordinc.com/blog/2025/12/bye.html&quot;&gt;cordinc.com&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;No, I’m not leaving, nor is this site. However some issues mean that my games will appear a bit less online.&lt;/p&gt;
+
+&lt;p&gt;The big issue is Itch.io. As of writing this, it has been 198 days since I initiated a payout for sales of my games (the first time I have done so on Itch), and it is still listed as “In Review”. The website says payouts should take 10-14 days. I created a support issue after 20 days and updated it after 34. After 50 days they said I need to update my tax information, which I did the same day (and let them know). Some weeks later the new tax info was listed as validated, but 100 days after that, still nothing has appeared.&lt;/p&gt;
+
+&lt;p&gt;I now have no trust in Itch.io. I have removed my games from sale there and they, nor any other game I control, will be available for sale there in the future (previously purchased copies will still accessible). Another addition to the &lt;a href=&quot;/blog/2024/05/bad_companies.html&quot;&gt;“never again”&lt;/a&gt; company list.&lt;/p&gt;
+
+&lt;p&gt;At the same time I requested payouts from the other online stores I use. Humble paid out in their stated timeframe without issue - good for them! Steam had some problems with my company name (despite the exact same name being fine for the previous payout). I had to change it to my actual name and then the payout went through. Annoying, but forgivable given their support was prompt and helpful. Although a month later the listed name throughout their system was changed back to the original company name - strange.&lt;/p&gt;
+
+&lt;p&gt;There was a similar bureaucratic tax issue with the hosting provider for online Concealed Intent games. However, I found their support especially unhelpful. I don’t want to get into the specifics, but I was left wondering why I am paying these people (Linode, now a part of Akamai). Moving to another provider would be difficult, so I checked the state of the online server. There have been 2 connections to the server in the last 12 months. Two game requests in the last 3 years. The last actual online game was played in 2021! I’m thinking of shutting it down and so have removed mention of online play on the sales pages.&lt;/p&gt;
+
+&lt;p&gt;As part of this Concealed Intent is not going on sale for the foreseeable future. I expect this means sales will go to 0. So far so good, the last copy sold was during the last sale in March. It has been 10 years since the game was released, time to let it rest.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Update 1/1/2026:&lt;/em&gt; A copy of Concealed Intent was sold on Steam at full price (!) in November. Something that hasn’t happened for some time. Now I feel obliged to keep the servers running a little longer. Itch payout is still marked as “In Review”, so nothing changes there.&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>Restart?</title>
@@ -292,9 +315,9 @@ spent getting back up to speed. That is the progress report, but …&lt;/p&gt;
       <link>http://www.jarrahtechnology.com/2023/03/12/Space-Hex-Duel-1.1.html</link>
       <pubDate>Sun, 12 Mar 2023 00:00:00 +0800</pubDate>
       <guid>http://www.jarrahtechnology.com/2023/03/12/Space-Hex-Duel-1.1</guid>
-      <description>&lt;center&gt;&lt;a href=&quot;https://jarrahtech.itch.io/spacehexduel&quot;&gt;&lt;img src=&quot;/assets/posts/ahb/capsule_lg.png&quot; alt=&quot;Space Hex Duel&quot; /&gt;&lt;/a&gt;&lt;/center&gt;
+      <description>&lt;p&gt;&lt;strong&gt;Update 12/12/2025:&lt;/strong&gt; Space Hex Duel is no longer for sale, &lt;a href=&quot;itch_sale&quot;&gt;see here&lt;/a&gt;.&lt;/p&gt;
 
-&lt;p&gt;The 1.1 patch of Space Hex Duel is now released and out on &lt;a href=&quot;https://jarrahtech.itch.io/spacehexduel&quot;&gt;Itch.io&lt;/a&gt; (and still PWYW - effectively free!). It is actually quite small release, there were no game breaking bugs, so this is mainly “quality of life” improvements. Normally this would be version 1.0.1, but there are a couple of extra screens to support an online connection (feedback page, news display on the main page), so I bumped it to 1.1. Other notable changes include: a timeout on the good AI so It doesn’t sit for minutes in hard situations looking for the best possible move; and a reworded tutorial with a YouTube video (embedded at the bottom of this post) for those who just want to jump straight in. The full changelist is below.&lt;/p&gt;
+&lt;p&gt;The 1.1 patch of Space Hex Duel is now released and out on Itch.io (and still PWYW - effectively free!). It is actually quite small release, there were no game breaking bugs, so this is mainly “quality of life” improvements. Normally this would be version 1.0.1, but there are a couple of extra screens to support an online connection (feedback page, news display on the main page), so I bumped it to 1.1. Other notable changes include: a timeout on the good AI so It doesn’t sit for minutes in hard situations looking for the best possible move; and a reworded tutorial with a YouTube video (embedded at the bottom of this post) for those who just want to jump straight in. The full changelist is below.&lt;/p&gt;
 
 &lt;p&gt;Next up I should start some prototyping work for my next game. Although I’m considering releasing Space Hex Duel to Steam at some point, which will require a few extra tasks. So maybe a 1.2 release in a few months to add those?&lt;/p&gt;
 
@@ -327,15 +350,10 @@ spent getting back up to speed. That is the progress report, but …&lt;/p&gt;
   &lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;https://www.jarrahtechnology.com/games/spacehexduel&quot;&gt;Website&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;https://www.jarrahtechnology.com/press/spacehexduel.html&quot;&gt;Presskit&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://jarrahtech.itch.io/spacehexduel&quot;&gt;Storefront&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;center&gt;
-    &lt;iframe frameborder=&quot;0&quot; src=&quot;https://itch.io/embed/1823532?linkback=true&quot; width=&quot;552&quot; height=&quot;167&quot;&gt;&lt;a href=&quot;https://jarrahtech.itch.io/spacehexduel&quot;&gt;Space Hex Duel by JarrahTech&lt;/a&gt;&lt;/iframe&gt;
-&lt;/center&gt;
-
-&lt;center&gt;
-    &lt;iframe height=&quot;167&quot; src=&quot;http://www.youtube.com/embed/dvyQinkVeHk&quot; frameborder=&quot;0&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;
+    &lt;iframe height=&quot;167&quot; src=&quot;http://www.youtube-nocookie.com/embed/dvyQinkVeHk&quot; frameborder=&quot;0&quot; allowfullscreen=&quot;&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot;&gt;&lt;/iframe&gt;
 &lt;/center&gt;
 </description>
     </item>
@@ -398,7 +416,7 @@ spent getting back up to speed. That is the progress report, but …&lt;/p&gt;
       <link>http://www.jarrahtechnology.com/2023/01/04/Inevitable.html</link>
       <pubDate>Wed, 04 Jan 2023 00:00:00 +0800</pubDate>
       <guid>http://www.jarrahtechnology.com/2023/01/04/Inevitable</guid>
-      <description>&lt;p&gt;The big news from last month is &lt;a href=&quot;https://jarrahtech.itch.io/spacehexduel&quot;&gt;Space Hex Duel is released&lt;/a&gt;!&lt;/p&gt;
+      <description>&lt;p&gt;The big news from last month is Space Hex Duel is released!&lt;/p&gt;
 
 &lt;p&gt;The plan was to take the rest of December dealing with a little marketing, the holidays and do some coding for fun before choosing the next project. Well I managed two of those. My internet connection died the day after release and only got repaired nearly a fortnight later, so not much marketing. There have been seven downloads of the game and two people got back to me - one liked it (and paid for it despite being PWYW - thanks!), the other had difficulty with the tutorial. Thanks to the feedback and some of my own thoughts, I now have a couple of things to change. Time for a patch release. It probably won’t be for this month, but hopefully early Feb it will be done. Then I’ll do some more marketing and revisit a possible Steam release.&lt;/p&gt;
 
@@ -429,17 +447,15 @@ spent getting back up to speed. That is the progress report, but …&lt;/p&gt;
       <link>http://www.jarrahtechnology.com/2022/12/09/Space-Hex-Duel-Released.html</link>
       <pubDate>Fri, 09 Dec 2022 00:00:00 +0800</pubDate>
       <guid>http://www.jarrahtechnology.com/2022/12/09/Space-Hex-Duel-Released</guid>
-      <description>&lt;center&gt;&lt;a href=&quot;https://jarrahtech.itch.io/spacehexduel&quot;&gt;&lt;img src=&quot;/assets/posts/ahb/capsule_lg.png&quot; alt=&quot;Space Hex Duel&quot; /&gt;&lt;/a&gt;&lt;/center&gt;
+      <description>&lt;p&gt;&lt;strong&gt;Update 12/12/2025:&lt;/strong&gt; Space Hex Duel is no longer for sale, &lt;a href=&quot;itch_sale&quot;&gt;see here&lt;/a&gt;.&lt;/p&gt;
 
-&lt;p&gt;It is done! Space Hex Duel is now available on &lt;a href=&quot;https://jarrahtech.itch.io/spacehexduel&quot;&gt;Itch.io&lt;/a&gt; as a Pay-What-You-Want (PWYW) download (suggested donation: US$2).
+&lt;p&gt;It is done! Space Hex Duel is now available on Itch.io as a Pay-What-You-Want (PWYW) download (suggested donation: US$2).
 I recommend interested people download it for free, and if they enjoy it and would like to say thankyou, then go back and donate. I chose PWYW as a test - to get as
 many people as possible playing and see if it has any potential. Also, because it has not been playtested by anyone other than myself - hopefully there will
 not be many issues.&lt;/p&gt;
 
 &lt;center&gt;
-    &lt;iframe height=&quot;167&quot; src=&quot;http://www.youtube.com/embed/62viGwySbjk&quot; frameborder=&quot;0&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;
-
-    &lt;iframe frameborder=&quot;0&quot; src=&quot;https://itch.io/embed/1823532?linkback=true&quot; width=&quot;552&quot; height=&quot;167&quot;&gt;&lt;a href=&quot;https://jarrahtech.itch.io/spacehexduel&quot;&gt;Space Hex Duel by JarrahTech&lt;/a&gt;&lt;/iframe&gt;
+    &lt;iframe height=&quot;167&quot; src=&quot;http://www.youtube-nocookie.com/embed/62viGwySbjk&quot; frameborder=&quot;0&quot; allowfullscreen=&quot;&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot;&gt;&lt;/iframe&gt;
 &lt;/center&gt;
 
 &lt;p&gt;For the basic marketing material see above and:&lt;/p&gt;
@@ -447,7 +463,6 @@ not be many issues.&lt;/p&gt;
 &lt;ul&gt;
   &lt;li&gt;&lt;a href=&quot;https://www.jarrahtechnology.com/games/spacehexduel&quot;&gt;Website&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;https://www.jarrahtechnology.com/press/spacehexduel.html&quot;&gt;Presskit&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://jarrahtech.itch.io/spacehexduel&quot;&gt;Storefront&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;p&gt;So what next?&lt;/p&gt;
@@ -456,32 +471,6 @@ not be many issues.&lt;/p&gt;
 Next, fix any bugs that come up. Since I should have tons of time apart from bugfixing (&lt;em&gt;fingers crossed&lt;/em&gt;), I need to decide what to do next. I have 5 possibilities, from the obvious (Concealed Intent 2D) to the unusual (not telling yet!). I also need to decide if I should release this game to Steam. I’m tempted, just because Steam is so big compared to everyone else in PC games that if it is not there then the game will be obscure. However, releasing to Steam will require some extra work, and I don’t want to start that yet. Instead I will mostly spend the few weeks mostly on just-for-fun programming and household tasks. The plan being to start the new year on the next game (and if decide to do it, Steam).&lt;/p&gt;
 
 &lt;p&gt;Happy Holidays.&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>So Close - Progress Report</title>
-      <link>http://www.jarrahtechnology.com/2022/12/04/So-Close.html</link>
-      <pubDate>Sun, 04 Dec 2022 00:00:00 +0800</pubDate>
-      <guid>http://www.jarrahtechnology.com/2022/12/04/So-Close</guid>
-      <description>&lt;p&gt;Ahhh, I am agonisingly close to release! This progress report is delayed a few days because I thought I could get it out yesterday. The game is complete (enough :). However, I forgot how long it takes to make a trailer video and other marketing materials. Now the plan is to release by Friday (9th). The trailer should be done on Monday, but then there is copy/images for various forums (Itch, website, IndieDB, mailing list, …) and I have decided to have another go at improving the AI time estimation function (presently it can be badly wrong).&lt;/p&gt;
-
-&lt;p&gt;My TODO list for the month:&lt;/p&gt;
-
-&lt;ol&gt;
-  &lt;li&gt;Release!&lt;/li&gt;
-  &lt;li&gt;???&lt;/li&gt;
-  &lt;li&gt;Profit&lt;/li&gt;
-&lt;/ol&gt;
-
-&lt;p&gt;The tasks completed last month were:&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;Finished Tutorial&lt;/li&gt;
-  &lt;li&gt;Improved UI and text&lt;/li&gt;
-  &lt;li&gt;Lots of QA/bugfixing&lt;/li&gt;
-  &lt;li&gt;Started creating marketing materials&lt;/li&gt;
-&lt;/ul&gt;
 </description>
     </item>
     
