@@ -6,9 +6,24 @@
     <atom:link href="http://www.jarrahtechnology.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Jarrah Technology</description>
     <language>en-us</language>
-    <pubDate>Thu, 15 Jan 2026 15:07:52 +0800</pubDate>
-    <lastBuildDate>Thu, 15 Jan 2026 15:07:52 +0800</lastBuildDate>
+    <pubDate>Fri, 21 Aug 2026 16:56:38 +0800</pubDate>
+    <lastBuildDate>Fri, 21 Aug 2026 16:56:38 +0800</lastBuildDate>
 
+    
+    <item>
+      <title>Bye Update</title>
+      <link>http://www.jarrahtechnology.com/2026/08/19/Bye-Update.html</link>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 +0800</pubDate>
+      <guid>http://www.jarrahtechnology.com/2026/08/19/Bye-Update</guid>
+      <description>&lt;p&gt;This is a much delayed update and continuance of my &lt;a href=&quot;/blog/2025/12/Bye.html&quot;&gt;previous similarly themed post&lt;/a&gt;. Firstly, the separation continues and expands! After a year of waiting for the Itch.io payment (and many messages through their support system) I had enough. I made a post on Reddit and planned to end it there. Amazingly, within a few hours of that posting Itch.io paid out the money they owed me. I felt silly for wasting months of time with their support system, I should have gone public straight away. However, my opinion of them has not changed, and I will not be selling games on Itch ever again (although if I’m giving away games, maybe I make them available there so they can pay the bandwith). Of course that is not much loss to them since I’m not actually selling any games anywhere at the moment.&lt;/p&gt;
+
+&lt;p&gt;Also Humble are about to deactivate their external sales widget. What’s that? Doesn’t matter anymore so I not explaining it other than to say the only place to get Concealed Intent (now my only game available) is on the official Steam and Humble storefronts. To avoid dead links I have endeavoured to remove any link or widget to other sites, not a big deal since lifetime sales outside of the current stores are in the single digit level.&lt;/p&gt;
+
+&lt;p&gt;The last copy of Concealed Intent sold was last November (but strangely there are still occasional card sales on Steam!?). Thus I am once again considering shutting down the servers. There are no plans yet, but if I do make a decision there will be an announcement here well in advance.&lt;/p&gt;
+
+&lt;p&gt;Nothing new to announce for gamedev. I have started and abandoned a few ideas. Right now I’m in the exciting starting phase of a new game. Although I fear the idea is far too large for a single dev, especially considering my disillusionment with AI code assistants (a long story). Again, if the situation changes and I begin to get some traction I’ll reveal it here.&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>Bye</title>
@@ -439,38 +454,6 @@ spent getting back up to speed. That is the progress report, but …&lt;/p&gt;
   &lt;li&gt;Think about next project&lt;/li&gt;
 &lt;/ul&gt;
 
-</description>
-    </item>
-    
-    <item>
-      <title>Space Hex Duel Released!</title>
-      <link>http://www.jarrahtechnology.com/2022/12/09/Space-Hex-Duel-Released.html</link>
-      <pubDate>Fri, 09 Dec 2022 00:00:00 +0800</pubDate>
-      <guid>http://www.jarrahtechnology.com/2022/12/09/Space-Hex-Duel-Released</guid>
-      <description>&lt;p&gt;&lt;strong&gt;Update 12/12/2025:&lt;/strong&gt; Space Hex Duel is no longer for sale, &lt;a href=&quot;itch_sale&quot;&gt;see here&lt;/a&gt;.&lt;/p&gt;
-
-&lt;p&gt;It is done! Space Hex Duel is now available on Itch.io as a Pay-What-You-Want (PWYW) download (suggested donation: US$2).
-I recommend interested people download it for free, and if they enjoy it and would like to say thankyou, then go back and donate. I chose PWYW as a test - to get as
-many people as possible playing and see if it has any potential. Also, because it has not been playtested by anyone other than myself - hopefully there will
-not be many issues.&lt;/p&gt;
-
-&lt;center&gt;
-    &lt;iframe height=&quot;167&quot; src=&quot;http://www.youtube-nocookie.com/embed/62viGwySbjk&quot; frameborder=&quot;0&quot; allowfullscreen=&quot;&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot;&gt;&lt;/iframe&gt;
-&lt;/center&gt;
-
-&lt;p&gt;For the basic marketing material see above and:&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href=&quot;https://www.jarrahtechnology.com/games/spacehexduel&quot;&gt;Website&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://www.jarrahtechnology.com/press/spacehexduel.html&quot;&gt;Presskit&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;So what next?&lt;/p&gt;
-
-&lt;p&gt;The first task will be to let people know the game is released. Time to dust off my mailing list and Twitter/Mastodon accounts. Probably a few other places too. If nothing else it is good practice.
-Next, fix any bugs that come up. Since I should have tons of time apart from bugfixing (&lt;em&gt;fingers crossed&lt;/em&gt;), I need to decide what to do next. I have 5 possibilities, from the obvious (Concealed Intent 2D) to the unusual (not telling yet!). I also need to decide if I should release this game to Steam. I’m tempted, just because Steam is so big compared to everyone else in PC games that if it is not there then the game will be obscure. However, releasing to Steam will require some extra work, and I don’t want to start that yet. Instead I will mostly spend the few weeks mostly on just-for-fun programming and household tasks. The plan being to start the new year on the next game (and if decide to do it, Steam).&lt;/p&gt;
-
-&lt;p&gt;Happy Holidays.&lt;/p&gt;
 </description>
     </item>
     
