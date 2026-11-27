@@ -3,7 +3,7 @@
     <title type="text" xml:lang="en">Jarrah Technology</title>
     <link type="application/atom+xml" href="http://www.jarrahtechnology.com/atom.xml" rel="self"/>
     <link type="text" href="http://www.jarrahtechnology.com" rel="alternate"/>
-    <updated>2026-08-21T16:56:38+08:00</updated>
+    <updated>2026-11-27T11:14:51+08:00</updated>
     <id>http://www.jarrahtechnology.com</id>
     <author>
         <name>Jarrah Technology</name>
@@ -17,7 +17,7 @@
         <published>2026-08-19T00:00:00+08:00</published>
         <updated>2026-08-19T00:00:00+08:00</updated>
         <id>http://www.jarrahtechnology.com/2026/08/19/Bye-Update.html/</id>
-        <content type="html">&lt;p&gt;This is a much delayed update and continuance of my &lt;a href=&quot;/blog/2025/12/Bye.html&quot;&gt;previous similarly themed post&lt;/a&gt;. Firstly, the separation continues and expands! After a year of waiting for the Itch.io payment (and many messages through their support system) I had enough. I made a post on Reddit and planned to end it there. Amazingly, within a few hours of that posting Itch.io paid out the money they owed me. I felt silly for wasting months of time with their support system, I should have gone public straight away. However, my opinion of them has not changed, and I will not be selling games on Itch ever again (although if I’m giving away games, maybe I make them available there so they can pay the bandwith). Of course that is not much loss to them since I’m not actually selling any games anywhere at the moment.&lt;/p&gt;
+        <content type="html">&lt;p&gt;This is a much delayed update and continuance of my &lt;a href=&quot;/2025/12/12/Bye.html&quot;&gt;previous similarly themed post&lt;/a&gt;. Firstly, the separation continues and expands! After a year of waiting for the Itch.io payment (and many messages through their support system) I had enough. I made a post on Reddit and planned to end it there. Amazingly, within a few hours of that posting Itch.io paid out the money they owed me. I felt silly for wasting months of time with their support system, I should have gone public straight away. However, my opinion of them has not changed, and I will not be selling games on Itch ever again (although if I’m giving away games, maybe I make them available there so they can pay the bandwith). Of course that is not much loss to them since I’m not actually selling any games anywhere at the moment.&lt;/p&gt;
 
 &lt;p&gt;Also Humble are about to deactivate their external sales widget. What’s that? Doesn’t matter anymore so I not explaining it other than to say the only place to get Concealed Intent (now my only game available) is on the official Steam and Humble storefronts. To avoid dead links I have endeavoured to remove any link or widget to other sites, not a big deal since lifetime sales outside of the current stores are in the single digit level.&lt;/p&gt;
 
@@ -33,13 +33,13 @@
         <published>2025-12-12T00:00:00+08:00</published>
         <updated>2025-12-12T00:00:00+08:00</updated>
         <id>http://www.jarrahtechnology.com/2025/12/12/Bye.html/</id>
-        <content type="html">&lt;p&gt;&lt;em&gt;This post was first published at &lt;a href=&quot;www.cordinc.com/blog/2025/12/bye.html&quot;&gt;cordinc.com&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
+        <content type="html">&lt;p&gt;&lt;em&gt;This post was first published at &lt;a href=&quot;https://www.cordinc.com/blog/2025/12/bye.html&quot;&gt;cordinc.com&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
 
 &lt;p&gt;No, I’m not leaving, nor is this site. However some issues mean that my games will appear a bit less online.&lt;/p&gt;
 
 &lt;p&gt;The big issue is Itch.io. As of writing this, it has been 198 days since I initiated a payout for sales of my games (the first time I have done so on Itch), and it is still listed as “In Review”. The website says payouts should take 10-14 days. I created a support issue after 20 days and updated it after 34. After 50 days they said I need to update my tax information, which I did the same day (and let them know). Some weeks later the new tax info was listed as validated, but 100 days after that, still nothing has appeared.&lt;/p&gt;
 
-&lt;p&gt;I now have no trust in Itch.io. I have removed my games from sale there and they, nor any other game I control, will be available for sale there in the future (previously purchased copies will still accessible). Another addition to the &lt;a href=&quot;/blog/2024/05/bad_companies.html&quot;&gt;“never again”&lt;/a&gt; company list.&lt;/p&gt;
+&lt;p&gt;I now have no trust in Itch.io. I have removed my games from sale there and they, nor any other game I control, will be available for sale there in the future (previously purchased copies will still accessible). Another addition to the &lt;a href=&quot;https://www.cordinc.com/blog/2024/05/bad_companies.html&quot;&gt;“never again”&lt;/a&gt; company list.&lt;/p&gt;
 
 &lt;p&gt;At the same time I requested payouts from the other online stores I use. Humble paid out in their stated timeframe without issue - good for them! Steam had some problems with my company name (despite the exact same name being fine for the previous payout). I had to change it to my actual name and then the payout went through. Annoying, but forgivable given their support was prompt and helpful. Although a month later the listed name throughout their system was changed back to the original company name - strange.&lt;/p&gt;
 
@@ -201,7 +201,7 @@ spent getting back up to speed. That is the progress report, but …&lt;/p&gt;
 
 &lt;p&gt;I have two Unity games available. Both Concealed Intent and SpaceHexDuel are written using Unity v5, first released in 2015 and last updated in 2019. Both were released long before these new fees were announced and both are far from clearing the install hurdle. So they should be safe from Unity’s capriciousness. However, the idea that Unity could change the terms of the agreement I had with them from nearly 10 years ago (when I purchased the engine, there has been no money or purchases since) just removes any trust I have in them. Honestly, fuck Unity!&lt;/p&gt;
 
-&lt;p&gt;Luckily, I have a small headstart on abandoning Unity - thus the smugness. Back in April &lt;a href=&quot;https://www.jarrahtechnology.com/2023/04/03/Annoyance.html&quot;&gt;I wrote how I was too annoyed by Unity to keep using it&lt;/a&gt;. After a brief dalliance with Three.js I decided to use Babylon.js as my new engine. Since then I haven’t gotten far due to various distractions (like being out of the country for a month). Now there is a flood of devs away from Unity and most seem to be going to Godot. Did I make the right choice? I don’t know. Time to create some prototypes to find out!&lt;/p&gt;
+&lt;p&gt;Luckily, I have a small headstart on abandoning Unity - thus the smugness. Back in April &lt;a href=&quot;/2023/04/03/Annoyance.html&quot;&gt;I wrote how I was too annoyed by Unity to keep using it&lt;/a&gt;. After a brief dalliance with Three.js I decided to use Babylon.js as my new engine. Since then I haven’t gotten far due to various distractions (like being out of the country for a month). Now there is a flood of devs away from Unity and most seem to be going to Godot. Did I make the right choice? I don’t know. Time to create some prototypes to find out!&lt;/p&gt;
 </content>
     </entry>
     
@@ -278,7 +278,7 @@ spent getting back up to speed. That is the progress report, but …&lt;/p&gt;
         <published>2023-05-02T00:00:00+08:00</published>
         <updated>2023-05-02T00:00:00+08:00</updated>
         <id>http://www.jarrahtechnology.com/2023/05/02/Babylon.html/</id>
-        <content type="html">&lt;p&gt;Over the last month I investigated alternatives to the Unity3d game engine. In particular, the Javascript based Babylon engine (I took a look at Tyrian too, but it is 2d only so I moved on). Now there is HexTacToe, an incredibly simple hex based tic-tac-toe game created as a Scala.js and Babylon.js proof-of-concept. &lt;a href=&quot;https://www.jarrahtechnology.com/HexTacToe/&quot;&gt;Play it here&lt;/a&gt; and the &lt;a href=&quot;https://github.com/jarrahtech/HexTacToe&quot;&gt;code is on Github here&lt;/a&gt;. I still need to clean it up a bit, but the functionality is all done. The point has been proved, all these technologies play nicely together. There was the occasional frustration, but overall it went quite well. I am impressed. There is not the community or game tooling available for Babylon as for Unity. However, there are other benefits. Definitely something for me to think about. I will need to write that post on pros/cons of different engines from my point-of-view.&lt;/p&gt;
+        <content type="html">&lt;p&gt;Over the last month I investigated alternatives to the Unity3d game engine. In particular, the Javascript based Babylon engine (I took a look at Tyrian too, but it is 2d only so I moved on). Now there is HexTacToe, an incredibly simple hex based tic-tac-toe game created as a Scala.js and Babylon.js proof-of-concept. &lt;a href=&quot;/HexTacToe/&quot;&gt;Play it here&lt;/a&gt; and the &lt;a href=&quot;https://github.com/jarrahtech/HexTacToe&quot;&gt;code is on Github here&lt;/a&gt;. I still need to clean it up a bit, but the functionality is all done. The point has been proved, all these technologies play nicely together. There was the occasional frustration, but overall it went quite well. I am impressed. There is not the community or game tooling available for Babylon as for Unity. However, there are other benefits. Definitely something for me to think about. I will need to write that post on pros/cons of different engines from my point-of-view.&lt;/p&gt;
 
 &lt;p&gt;April was the month highest gamedev hours since starting this fulltime, largely because I would not give up on the problems integrating the technologies in HexTacToe (it always felt like I was so close to getting it working, and I generally was). A nice target for me to aim for again in future, but not this coming month. There is a long list of non-gamedev tasks to get done that I have been ignoring since before going to Adelaide in March. So I’m lowering expectations for May. Gamedev-wise it will be mainly reading and experimentation.&lt;/p&gt;
 
@@ -305,7 +305,7 @@ spent getting back up to speed. That is the progress report, but …&lt;/p&gt;
         <published>2023-04-03T00:00:00+08:00</published>
         <updated>2023-04-03T00:00:00+08:00</updated>
         <id>http://www.jarrahtechnology.com/2023/04/03/Annoyance.html/</id>
-        <content type="html">&lt;p&gt;Last month split into 4 parts. First the &lt;a href=&quot;https://www.jarrahtechnology.com/2023/03/12/Space-Hex-Duel-1.1.html&quot;&gt;1.1 version of Space Hex Duel was completed and released&lt;/a&gt;. Next I worked on testing out new tools and setting up the Ci2D dev environment. Then I gave up on that in annoyance and just did some fun coding before finishing with a holiday to Adelaide.&lt;/p&gt;
+        <content type="html">&lt;p&gt;Last month split into 4 parts. First the &lt;a href=&quot;/2023/03/12/Space-Hex-Duel-1.1.html&quot;&gt;1.1 version of Space Hex Duel was completed and released&lt;/a&gt;. Next I worked on testing out new tools and setting up the Ci2D dev environment. Then I gave up on that in annoyance and just did some fun coding before finishing with a holiday to Adelaide.&lt;/p&gt;
 
 &lt;p&gt;What annoyed me? Unity. In particular Unity 5.6, and the lack of support in modern libraries and technologies. Admittedly that version is about 6 years old, but it is the version I own (forever) and the prices have risen significantly for the current version. Do I really want to spend the money for an update? I don’t need any of the big new features, but there will come a time that I just won’t be able to build and run with the old version anymore. Already VS Code (my IDE) no longer supports the version of .Net required by 5.6 (I had to trick it to work productively). I don’t want to end up trapped. So it is time to investigate my options:&lt;/p&gt;
 
@@ -381,8 +381,8 @@ spent getting back up to speed. That is the progress report, but …&lt;/p&gt;
   &lt;li&gt;
     &lt;p&gt;Give different enemy types different names&lt;/p&gt;
   &lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://www.jarrahtechnology.com/games/spacehexduel&quot;&gt;Website&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://www.jarrahtechnology.com/press/spacehexduel.html&quot;&gt;Presskit&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;/games/spacehexduel&quot;&gt;Website&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;/press/spacehexduel.html&quot;&gt;Presskit&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;center&gt;
@@ -397,7 +397,7 @@ spent getting back up to speed. That is the progress report, but …&lt;/p&gt;
         <published>2023-03-01T00:00:00+08:00</published>
         <updated>2023-03-01T00:00:00+08:00</updated>
         <id>http://www.jarrahtechnology.com/2023/03/01/Solid.html/</id>
-        <content type="html">&lt;p&gt;February was a solid month. Nothing flashy or fancy, but just clearing the task list. Not bad considering I lost probably 4-5 complete days to tasks around the house. A couple of interesting issues arose. It turns out that the version of .Net Unity 5.6 uses does not support TLS1.2+ so doesn’t work on recent web services - like the host I deployed the generic server. That took a little fiddling to get working. Before working out a solution, for a couple of days, I thought the whole thing would need to be scrapped - I was not a happy boy! Also realised I needed to change the server to build-in internationalisation of strings - that was was fiddly, but not hard.&lt;/p&gt;
+        <content type="html">&lt;p&gt;February was a solid month. Nothing flashy or fancy, but just clearing the task list. Not bad considering I lost probably 4-5 complete days to tasks around the house. A couple of interesting issues arose. It turns out that the version of .Net Unity 5.6 uses does not support TLS1.2+ so doesn’t work on recent web services - like the host I deployed the generic server. That took a little fiddling to get working. Before working out a solution, for a couple of days, I thought the whole thing would need to be scrapped - I was not a happy boy! Also realised I needed to change the server to build-in internationalisation of strings - that was fiddly, but not hard.&lt;/p&gt;
 
 &lt;p&gt;The SHD patch release is not done, but very close. Now I just need to: finish up the tutorial changes; record a video of me doing the tutorial; and then final testing. There is a good chance this will be complete in early March. Then hopefully my Internet will hold up long enough to do a little marketing. I’ll be losing a week due to holidays, so just those few tasks are the goals for the month. If there is time after that there always things to do: start Ci2d; improve the generic server; write libraries. I’ll work it out when the time comes.&lt;/p&gt;
 

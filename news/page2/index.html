@@ -90,7 +90,7 @@ spent getting back up to speed. That is the progress report, but …</p>
 
 <p>I have two Unity games available. Both Concealed Intent and SpaceHexDuel are written using Unity v5, first released in 2015 and last updated in 2019. Both were released long before these new fees were announced and both are far from clearing the install hurdle. So they should be safe from Unity’s capriciousness. However, the idea that Unity could change the terms of the agreement I had with them from nearly 10 years ago (when I purchased the engine, there has been no money or purchases since) just removes any trust I have in them. Honestly, fuck Unity!</p>
 
-<p>Luckily, I have a small headstart on abandoning Unity - thus the smugness. Back in April <a href="https://www.jarrahtechnology.com/2023/04/03/Annoyance.html">I wrote how I was too annoyed by Unity to keep using it</a>. After a brief dalliance with Three.js I decided to use Babylon.js as my new engine. Since then I haven’t gotten far due to various distractions (like being out of the country for a month). Now there is a flood of devs away from Unity and most seem to be going to Godot. Did I make the right choice? I don’t know. Time to create some prototypes to find out!</p>
+<p>Luckily, I have a small headstart on abandoning Unity - thus the smugness. Back in April <a href="/2023/04/03/Annoyance.html">I wrote how I was too annoyed by Unity to keep using it</a>. After a brief dalliance with Three.js I decided to use Babylon.js as my new engine. Since then I haven’t gotten far due to various distractions (like being out of the country for a month). Now there is a flood of devs away from Unity and most seem to be going to Godot. Did I make the right choice? I don’t know. Time to create some prototypes to find out!</p>
 </p>
       
         <hr>
@@ -199,7 +199,7 @@ Tags:
       <a class="post" href="/news/tag/DevDiary.html">DevDiary</a>
     
   <br/>
-        <p><p>Over the last month I investigated alternatives to the Unity3d game engine. In particular, the Javascript based Babylon engine (I took a look at Tyrian too, but it is 2d only so I moved on). Now there is HexTacToe, an incredibly simple hex based tic-tac-toe game created as a Scala.js and Babylon.js proof-of-concept. <a href="https://www.jarrahtechnology.com/HexTacToe/">Play it here</a> and the <a href="https://github.com/jarrahtech/HexTacToe">code is on Github here</a>. I still need to clean it up a bit, but the functionality is all done. The point has been proved, all these technologies play nicely together. There was the occasional frustration, but overall it went quite well. I am impressed. There is not the community or game tooling available for Babylon as for Unity. However, there are other benefits. Definitely something for me to think about. I will need to write that post on pros/cons of different engines from my point-of-view.</p>
+        <p><p>Over the last month I investigated alternatives to the Unity3d game engine. In particular, the Javascript based Babylon engine (I took a look at Tyrian too, but it is 2d only so I moved on). Now there is HexTacToe, an incredibly simple hex based tic-tac-toe game created as a Scala.js and Babylon.js proof-of-concept. <a href="/HexTacToe/">Play it here</a> and the <a href="https://github.com/jarrahtech/HexTacToe">code is on Github here</a>. I still need to clean it up a bit, but the functionality is all done. The point has been proved, all these technologies play nicely together. There was the occasional frustration, but overall it went quite well. I am impressed. There is not the community or game tooling available for Babylon as for Unity. However, there are other benefits. Definitely something for me to think about. I will need to write that post on pros/cons of different engines from my point-of-view.</p>
 
 <p>April was the month highest gamedev hours since starting this fulltime, largely because I would not give up on the problems integrating the technologies in HexTacToe (it always felt like I was so close to getting it working, and I generally was). A nice target for me to aim for again in future, but not this coming month. There is a long list of non-gamedev tasks to get done that I have been ignoring since before going to Adelaide in March. So I’m lowering expectations for May. Gamedev-wise it will be mainly reading and experimentation.</p>
 
@@ -231,7 +231,7 @@ Tags:
       <a class="post" href="/news/tag/DevDiary.html">DevDiary</a>
     
   <br/>
-        <p><p>Last month split into 4 parts. First the <a href="https://www.jarrahtechnology.com/2023/03/12/Space-Hex-Duel-1.1.html">1.1 version of Space Hex Duel was completed and released</a>. Next I worked on testing out new tools and setting up the Ci2D dev environment. Then I gave up on that in annoyance and just did some fun coding before finishing with a holiday to Adelaide.</p>
+        <p><p>Last month split into 4 parts. First the <a href="/2023/03/12/Space-Hex-Duel-1.1.html">1.1 version of Space Hex Duel was completed and released</a>. Next I worked on testing out new tools and setting up the Ci2D dev environment. Then I gave up on that in annoyance and just did some fun coding before finishing with a holiday to Adelaide.</p>
 
 <p>What annoyed me? Unity. In particular Unity 5.6, and the lack of support in modern libraries and technologies. Admittedly that version is about 6 years old, but it is the version I own (forever) and the prices have risen significantly for the current version. Do I really want to spend the money for an update? I don’t need any of the big new features, but there will come a time that I just won’t be able to build and run with the old version anymore. Already VS Code (my IDE) no longer supports the version of .Net required by 5.6 (I had to trick it to work productively). I don’t want to end up trapped. So it is time to investigate my options:</p>
 
@@ -314,8 +314,8 @@ Tags:
   <li>
     <p>Give different enemy types different names</p>
   </li>
-  <li><a href="https://www.jarrahtechnology.com/games/spacehexduel">Website</a></li>
-  <li><a href="https://www.jarrahtechnology.com/press/spacehexduel.html">Presskit</a></li>
+  <li><a href="/games/spacehexduel">Website</a></li>
+  <li><a href="/press/spacehexduel.html">Presskit</a></li>
 </ul>
 
 <center>
@@ -337,7 +337,7 @@ Tags:
       <a class="post" href="/news/tag/ProgressReport.html">ProgressReport</a>
     
   <br/>
-        <p><p>February was a solid month. Nothing flashy or fancy, but just clearing the task list. Not bad considering I lost probably 4-5 complete days to tasks around the house. A couple of interesting issues arose. It turns out that the version of .Net Unity 5.6 uses does not support TLS1.2+ so doesn’t work on recent web services - like the host I deployed the generic server. That took a little fiddling to get working. Before working out a solution, for a couple of days, I thought the whole thing would need to be scrapped - I was not a happy boy! Also realised I needed to change the server to build-in internationalisation of strings - that was was fiddly, but not hard.</p>
+        <p><p>February was a solid month. Nothing flashy or fancy, but just clearing the task list. Not bad considering I lost probably 4-5 complete days to tasks around the house. A couple of interesting issues arose. It turns out that the version of .Net Unity 5.6 uses does not support TLS1.2+ so doesn’t work on recent web services - like the host I deployed the generic server. That took a little fiddling to get working. Before working out a solution, for a couple of days, I thought the whole thing would need to be scrapped - I was not a happy boy! Also realised I needed to change the server to build-in internationalisation of strings - that was fiddly, but not hard.</p>
 
 <p>The SHD patch release is not done, but very close. Now I just need to: finish up the tutorial changes; record a video of me doing the tutorial; and then final testing. There is a good chance this will be complete in early March. Then hopefully my Internet will hold up long enough to do a little marketing. I’ll be losing a week due to holidays, so just those few tasks are the goals for the month. If there is time after that there always things to do: start Ci2d; improve the generic server; write libraries. I’ll work it out when the time comes.</p>
 
